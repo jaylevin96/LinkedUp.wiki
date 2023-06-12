@@ -4,28 +4,28 @@
 ### Sign up
 * New users can sign up for the website via a sign-up form.
     * When on the sign up page users can:
-*** Enter First name, Last name, email, and password in a clear form
-*** User is navigated to the home page upon successful completion of sign up form
-** If user enters incorrect or invalid data:
-*** The website should inform users of the validation errors. The form should not reset any of the entered data so users can re-enter without needing to refill form data.
+    * Enter First name, Last name, email, and password in a clear form
+        * User is navigated to the home page upon successful completion of sign up form
+    * If user enters incorrect or invalid data:
+        * The website should inform users of the validation errors. The form should not reset any of the entered data so users can re-enter without needing to refill form data.
 
 
 ### Log in
 * Unauthorized users can log in to the website via a log-in form
-** When on the login page:
-*** Users can enter email and password
-*** Upon successful completion of the login form, the user will be navigated to the home page of the application.
-** When invalid data is entered:
-*** The website should inform users of the validation errors without resetting any entered data.
+    * When on the login page:
+        * Users can enter email and password
+        * Upon successful completion of the login form, the user will be navigated to the home page of the application.
+    * When invalid data is entered:
+        * The website should inform users of the validation errors without resetting any entered data.
 
 ### Demo user
 * Unauthorized users can quickly login as a Demo user to bypass the signup requirement. 
-** Upon selecting Demo user from the login page, the user should be redirected to the home page and signed in as the provided Demo user to start using the application seamlessly.
+    * Upon selecting Demo user from the login page, the user should be redirected to the home page and signed in as the provided Demo user to start using the application seamlessly.
 
 ### Log out
 * Signed in users can easily find a log out button throughout the application
-** While on any page of the site:
-*** Logged in users can sign out of their account and be redirected to a landing page for Linked Up.
+    * While on any page of the site:
+        * Logged in users can sign out of their account and be redirected to a landing page for Linked Up.
 
 
 ## LinkedUp Posts
@@ -43,7 +43,7 @@
 
 ### Delete Posts
 * Logged in users can delete posts they have created.
-** Users can delete their posts either from their profile or from the browse page.
+    * Users can delete their posts either from their profile or from the browse page.
 
 
 ## LinkedUp Comments
