@@ -3,7 +3,7 @@
 ## Users
 ### Sign up
 * New users can sign up for the website via a sign-up form.
-    ** When on the sign up page users can:
+    * When on the sign up page users can:
 *** Enter First name, Last name, email, and password in a clear form
 *** User is navigated to the home page upon successful completion of sign up form
 ** If user enters incorrect or invalid data:
