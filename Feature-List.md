@@ -40,4 +40,5 @@ LinkedUp is a social media website for users to share posts, see other posts, an
 
 # Bonus Features
 ## 1. Web sockets to drive Comments
+## 2. Use Web sockets and implement a direct message functionality
 
