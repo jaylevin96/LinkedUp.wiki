@@ -22,7 +22,8 @@
 <img width="1044" alt="Screenshot 2023-06-12 at 5 36 13 PM" src="https://github.com/jaylevin96/LinkedUp/assets/71112750/d20d8253-3c1a-484e-bf67-29b975f99c51">
 
 ## Home feed comment section
-<img width="1043" alt="Screenshot 2023-06-12 at 5 36 21 PM" src="https://github.com/jaylevin96/LinkedUp/assets/71112750/9bccc52f-7c18-4b4c-afc4-6fe72b746c88">
+<img width="1044" alt="Screenshot 2023-06-12 at 5 40 31 PM" src="https://github.com/jaylevin96/LinkedUp/assets/71112750/3362468a-199b-4a19-a7fb-9bc122f7c215">
+
 
 
 
