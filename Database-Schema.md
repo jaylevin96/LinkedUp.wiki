@@ -1,1 +1,1 @@
-https://app-academy.slack.com/files/U04EX3YF6JU/F05BR85JMJB/image.png
+![](https://app-academy.slack.com/files/U04EX3YF6JU/F05BR85JMJB/image.png)
