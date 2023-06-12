@@ -22,7 +22,7 @@
 * Unauthorized users can quickly login as a Demo user to bypass the signup requirement. 
 ** Upon selecting Demo user from the login page, the user should be redirected to the home page and signed in as the provided Demo user to start using the application seamlessly.
 
-###Log out
+### Log out
 * Signed in users can easily find a log out button throughout the application
 ** While on any page of the site:
 *** Logged in users can sign out of their account and be redirected to a landing page for Linked Up.
