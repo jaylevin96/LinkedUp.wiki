@@ -1,1 +1,1 @@
-<img width="1211" alt="Screenshot 2023-06-12 at 4 25 15 PM" src="https://github.com/jaylevin96/LinkedUp/assets/71112750/fd42389b-eb50-46ed-88dd-a590a8a58ea1">
+<img width="1323" alt="Screenshot 2023-06-12 at 4 34 56 PM" src="https://github.com/jaylevin96/LinkedUp/assets/71112750/9dc46846-298c-488e-848e-14bc1b43b7e8">
