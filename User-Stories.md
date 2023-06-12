@@ -10,7 +10,7 @@
 *** The website should inform users of the validation errors. The form should not reset any of the entered data so users can re-enter without needing to refill form data.
 
 
-###Log in
+### Log in
 * Unauthorized users can log in to the website via a log-in form
 ** When on the login page:
 *** Users can enter email and password
@@ -46,7 +46,7 @@
 ** Users can delete their posts either from their profile or from the browse page.
 
 
-##LinkedUp Comments
+## LinkedUp Comments
 ### Create Comments
 * Logged in users can create any number of comments on any posts they see
 
