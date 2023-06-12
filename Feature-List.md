@@ -1,0 +1,1 @@
+LinkedUp is a social media website for users to share posts, see other posts, and interact with other users by commenting and liking.
